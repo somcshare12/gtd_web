@@ -1,0 +1,1418 @@
+ [
+    {
+      "name": "Power Subsystem (PW)",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "Battery Unit",
+          "type": "Unit",
+          "unitId": "BTU",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "BTU1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "BTU2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Power Conditioning Unit",
+          "type": "Unit",
+          "unitId": "PCU",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "PCU",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Power Distribution Unit",
+          "type": "Unit",
+          "unitId": "PDU",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "PDU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "PDU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Solar Panel Deployable Unit",
+          "type": "Unit",
+          "unitId": "SDU",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "SDU",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Solar Panel Unit",
+          "type": "Unit",
+          "unitId": "SPU",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "SPU1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "PX Deployable Solar Panel Unit"
+            },
+            {
+              "name": "SPU2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "MX Deployable Solar Panel Unit"
+            },
+            {
+              "name": "SPU3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "MY Fixed Solar Panel Unit"
+            }
+          ]
+        },
+        {
+          "name": "Electro Explosive Device",
+          "type": "Unit",
+          "unitId": "EED",
+          "quantity": 4,
+          "children": [
+            {
+              "name": "EED1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "EED2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "EED3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "EED4",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "On Board Data Handling Subsystem (OB)",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "Central Terminal Unit",
+          "type": "Unit",
+          "unitId": "CTU",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CTU",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Remote Terminal Unit",
+          "type": "Unit",
+          "unitId": "RTU",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "RTU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "RTU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "RTU4",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Thermal Control Unit",
+          "type": "Unit",
+          "unitId": "TCU",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "TCU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": "Dedicated For Iqbal Telescope (TEL) Thermal Control Interface"
+            },
+            {
+              "name": "TCU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": "Replacement of RTU3"
+            }
+          ]
+        },
+        {
+          "name": "Solid State Recorder Unit",
+          "type": "Unit",
+          "unitId": "SSRU",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "SSRU",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Earth Observation Camera",
+          "type": "Unit",
+          "unitId": "ECAM",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "ECAM",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Solar Panel Unit Observation Camera",
+          "type": "Unit",
+          "unitId": "SCAM",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "SCAM",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Camera Processing Unit",
+          "type": "Unit",
+          "unitId": "CAMPU",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CAMPU",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Attitude & Orbit Control Subsystem (AO)",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "AOCS Central Computer",
+          "type": "Unit",
+          "unitId": "ACC",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "ACC",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Reaction Wheel Unit",
+          "type": "Unit",
+          "unitId": "RWU",
+          "quantity": 5,
+          "children": [
+            {
+              "name": "RWU1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "RWU2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "RWU3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "RWU4",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "RWU5",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Magneto Torquer",
+          "type": "Unit",
+          "unitId": "MTR",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "MTR1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "MTR2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "MTR3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Magneto Meter",
+          "type": "Unit",
+          "unitId": "MGM",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "MGM1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "MGM2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Star Sensor Electronics Unit",
+          "type": "Unit",
+          "unitId": "STEU",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "STEU1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "STEU2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "STEU3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Star Sensor Optical Head",
+          "type": "Unit",
+          "unitId": "STOH",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "STOH1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "STOH2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "STOH3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Star Sensor Radiator",
+          "type": "Unit",
+          "unitId": "STRD",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "STRD1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "STRD2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "STRD3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Coarse Sun Sensor",
+          "type": "Unit",
+          "unitId": "CSS",
+          "quantity": 12,
+          "children": [
+            {
+              "name": "CSS1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS4",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS5",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS6",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS7",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS8",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS9",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS10",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS11",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "CSS12",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Fine Sun Sensor",
+          "type": "Unit",
+          "unitId": "FSS",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "FSS",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": "FSS to be incorporated in place of DSS2"
+            }
+          ]
+        },
+        {
+          "name": "Integrated Gyro Assembly",
+          "type": "Unit",
+          "unitId": "IGA",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "IGA1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "IGA2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Global Navigation Satellite System",
+          "type": "Unit",
+          "unitId": "GNSS",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "GNSS1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "GNSS2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Global Navigation Satellite System Antenna",
+          "type": "Unit",
+          "unitId": "GNA",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "GNA1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "GNA2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Telemetry & Telecommand Subsystem (RF)",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "Telemetry Transmitter Unit",
+          "type": "Unit",
+          "unitId": "TTU",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "TTU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "TTU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Telecommand Receiver Unit",
+          "type": "Unit",
+          "unitId": "TRU",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "TRU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "TRU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Diplexer",
+          "type": "Unit",
+          "unitId": "DIU",
+          "quantity": 4,
+          "children": [
+            {
+              "name": "DIU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "DIU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "DIU3",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "DIU4",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Coupler",
+          "type": "Unit",
+          "unitId": "COU",
+          "quantity": 4,
+          "children": [
+            {
+              "name": "COU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "COU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "COU3",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "COU4",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "S Band Antenna",
+          "type": "Unit",
+          "unitId": "SNT",
+          "quantity": 4,
+          "children": [
+            {
+              "name": "SNT1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "SNT2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "SNT3 (SNTA1)",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "SNT4 (SNTA2)",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Data Transmission Subsystem (DT)",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "X Band Transmitter Unit",
+          "type": "Unit",
+          "unitId": "XTU",
+          "quantity": 4,
+          "children": [
+            {
+              "name": "XTU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XTU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XTU3",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XTU4",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "X Band Power Amplifier",
+          "type": "Unit",
+          "unitId": "XPA",
+          "quantity": 4,
+          "children": [
+            {
+              "name": "XPA1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XPA2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XPA3",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XPA4",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "X Band Pass Filter",
+          "type": "Unit",
+          "unitId": "XFU",
+          "quantity": 4,
+          "children": [
+            {
+              "name": "XFU1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XFU2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XFU3",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XFU4",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "X Band Antenna",
+          "type": "Unit",
+          "unitId": "XNT",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "XNT1",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "XNT2",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IQBAL Payload",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "Focal Plane Assembly",
+          "type": "Unit",
+          "unitId": "FPA",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "FPA",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "Focal Plane Assembly (FPA) Interface will be connected to Satellite Bus via FPA Bracket"
+            }
+          ]
+        },
+        {
+          "name": "Telescope",
+          "type": "Unit",
+          "unitId": "TEL",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "TEL",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "Telescope (TEL) Thermal Control Interface will be connected to Satellite Bus via Thermal Control Bracket"
+            }
+          ]
+        },
+        {
+          "name": "Data Storage Unit",
+          "type": "Unit",
+          "unitId": "DSU",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "DSU",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ELINT Payload",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "Payload Antenna Array",
+          "type": "Unit",
+          "unitId": "PLANTA",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "PLANTA",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Monopulse Comparator",
+          "type": "Unit",
+          "unitId": "MPC",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "MPC",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Payload Electronic Stack",
+          "type": "Unit",
+          "unitId": "PLES",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "PLES",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Propulsion Subsystem (PS)",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "Pressure Transducer",
+          "type": "Unit",
+          "unitId": "PT",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "PT",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Latching Valve",
+          "type": "Unit",
+          "unitId": "LV",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "LV1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "For 1NTH1-1NTH8"
+            },
+            {
+              "name": "LV2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "For 1NTH9-1NTH12"
+            },
+            {
+              "name": "LV3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": "For 5NTH"
+            }
+          ]
+        },
+        {
+          "name": "1N Thruster",
+          "type": "Unit",
+          "unitId": "1NTH",
+          "quantity": 12,
+          "children": [
+            {
+              "name": "1NTH1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH4",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH5",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH6",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH7",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH8",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH9",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH10",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH11",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NTH12",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "5N Thruster",
+          "type": "Unit",
+          "unitId": "5NTH",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "5NTH",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "1N Solenoid Valve",
+          "type": "Unit",
+          "unitId": "1NSV",
+          "quantity": 12,
+          "children": [
+            {
+              "name": "1NSV1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV4",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV5",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV6",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV7",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV8",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV9",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV10",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV11",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "1NSV12",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "5N Solenoid Valve",
+          "type": "Unit",
+          "unitId": "5NSV",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "5NSV",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Propellant Lines",
+          "type": "Unit",
+          "unitId": "PPL",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "PPL",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Tank",
+          "type": "Unit",
+          "unitId": "TANK",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "TANK1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "TANK2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Gas Fill/Drain Valve",
+          "type": "Unit",
+          "unitId": "GFDV",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "GFDV1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "GFDV2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Liquid Fill/Drain Valve",
+          "type": "Unit",
+          "unitId": "LFDV",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "LFDV",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Filter",
+          "type": "Unit",
+          "unitId": "FILTER",
+          "quantity": 3,
+          "children": [
+            {
+              "name": "FILTER1",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "FILTER2",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            },
+            {
+              "name": "FILTER3",
+              "type": "Instance",
+              "made": "Out Sourced",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Customer Furnished Instrument (CFI) Units",
+      "type": "Subsystem",
+      "children": [
+        {
+          "name": "Solar Patch Unit",
+          "type": "Unit",
+          "unitId": "CFI(SPU)",
+          "quantity": 2,
+          "children": [
+            {
+              "name": "CFI(SPU1)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            },
+            {
+              "name": "CFI(SPU2)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Battery Unit",
+          "type": "Unit",
+          "unitId": "CFI(BTU)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(BTU)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Battery Charging Module",
+          "type": "Unit",
+          "unitId": "CFI(BCM)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(BCM)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Artificial Intelligence",
+          "type": "Unit",
+          "unitId": "CFI(AI)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(AI)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Indigenous Magneto Meter",
+          "type": "Unit",
+          "unitId": "CFI(IMGM)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(IMGM)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Global Navigation Satellite System",
+          "type": "Unit",
+          "unitId": "CFI(GNSS)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(GNSS)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Global Navigation Satellite System Antenna",
+          "type": "Unit",
+          "unitId": "CFI(GNA)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(GNA)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Beacon Transmitter",
+          "type": "Unit",
+          "unitId": "CFI(BCTX)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(BCTX)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        },
+        {
+          "name": "Beacon Antenna",
+          "type": "Unit",
+          "unitId": "CFI(BCNT)",
+          "quantity": 1,
+          "children": [
+            {
+              "name": "CFI(BCNT)",
+              "type": "Instance",
+              "made": "In House",
+              "remarks": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]

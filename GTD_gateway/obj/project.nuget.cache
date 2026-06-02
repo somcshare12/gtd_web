@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "cJLm25zvH/I=",
+  "success": true,
+  "projectFilePath": "E:\\GTD_Web\\GTD_gateway\\GTD_web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zahee\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.abstractions\\2.7.3\\nats.client.abstractions.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.core\\2.7.3\\nats.client.core.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.hosting\\2.7.3\\nats.client.hosting.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.jetstream\\2.7.3\\nats.client.jetstream.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.keyvaluestore\\2.7.3\\nats.client.keyvaluestore.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.objectstore\\2.7.3\\nats.client.objectstore.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.serializers.json\\2.7.3\\nats.client.serializers.json.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.services\\2.7.3\\nats.client.services.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.client.simplified\\2.7.3\\nats.client.simplified.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\nats.net\\2.7.3\\nats.net.2.7.3.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
