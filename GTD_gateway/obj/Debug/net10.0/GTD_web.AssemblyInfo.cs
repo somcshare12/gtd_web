@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GTD_web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9d161d596c0a0b126d8405b0ef91eac97ca2dbf")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f16fdefe83a86398ae1ecd096111ea87c3d4f0b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("GTD_web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GTD_web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

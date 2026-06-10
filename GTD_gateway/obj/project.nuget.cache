@@ -1,10 +1,22 @@
 {
   "version": 2,
-  "dgSpecHash": "cJLm25zvH/I=",
+  "dgSpecHash": "020bA9qGXis=",
   "success": true,
   "projectFilePath": "E:\\GTD_Web\\GTD_gateway\\GTD_web.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\zahee\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.13\\microsoft.bcl.cryptography.9.0.13.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.data.sqlclient\\7.0.1\\microsoft.data.sqlclient.7.0.1.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.data.sqlclient.extensions.abstractions\\1.0.0\\microsoft.data.sqlclient.extensions.abstractions.1.0.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.data.sqlclient.internal.logging\\1.0.0\\microsoft.data.sqlclient.internal.logging.1.0.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.data.sqlclient.sni.runtime\\6.0.2\\microsoft.data.sqlclient.sni.runtime.6.0.2.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.16.0\\microsoft.identitymodel.abstractions.8.16.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.16.0\\microsoft.identitymodel.jsonwebtokens.8.16.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.identitymodel.logging\\8.16.0\\microsoft.identitymodel.logging.8.16.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.16.0\\microsoft.identitymodel.protocols.8.16.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.16.0\\microsoft.identitymodel.protocols.openidconnect.8.16.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.16.0\\microsoft.identitymodel.tokens.8.16.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
     "C:\\Users\\zahee\\.nuget\\packages\\nats.client.abstractions\\2.7.3\\nats.client.abstractions.2.7.3.nupkg.sha512",
     "C:\\Users\\zahee\\.nuget\\packages\\nats.client.core\\2.7.3\\nats.client.core.2.7.3.nupkg.sha512",
     "C:\\Users\\zahee\\.nuget\\packages\\nats.client.hosting\\2.7.3\\nats.client.hosting.2.7.3.nupkg.sha512",
@@ -15,7 +27,11 @@
     "C:\\Users\\zahee\\.nuget\\packages\\nats.client.services\\2.7.3\\nats.client.services.2.7.3.nupkg.sha512",
     "C:\\Users\\zahee\\.nuget\\packages\\nats.client.simplified\\2.7.3\\nats.client.simplified.2.7.3.nupkg.sha512",
     "C:\\Users\\zahee\\.nuget\\packages\\nats.net\\2.7.3\\nats.net.2.7.3.nupkg.sha512",
-    "C:\\Users\\zahee\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+    "C:\\Users\\zahee\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\system.configuration.configurationmanager\\9.0.13\\system.configuration.configurationmanager.9.0.13.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.16.0\\system.identitymodel.tokens.jwt.8.16.0.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\system.security.cryptography.pkcs\\9.0.13\\system.security.cryptography.pkcs.9.0.13.nupkg.sha512",
+    "C:\\Users\\zahee\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.13\\system.security.cryptography.protecteddata.9.0.13.nupkg.sha512"
   ],
   "logs": []
 }

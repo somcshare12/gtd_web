@@ -54,7 +54,11 @@
           "dependencies": {
             "Dapper": {
               "target": "Package",
-              "version": "[2.1.72, )"
+              "version": "[2.1.79, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[7.0.1, )"
             },
             "NATS.Net": {
               "target": "Package",

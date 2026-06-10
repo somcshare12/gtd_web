@@ -12,34 +12,13 @@ const { lastMessage, connected } = useNatsStream('/api/stream/test');
 
 return (
     <div className="app">
-      <Header />     
-      <LeftPanel />
+      <Header />       
       <CentralArea />
-      <RightPanel />
       <EventLog />      
     </div>
 );
 }
 
 
-/*
-function App() {
-const { lastMessage, connected } = useNatsStream('/api/stream/test');
 
 
-  return (
-    <div className="app">
-      <Header />     
-      <LeftPanel />
-      <CentralArea />
-      <RightPanel />
-      <EventLog />
-      <div style={{ padding: 24, fontFamily: 'monospace' }}>
-      <h1>NATS → Gateway → React</h1>
-      <p>Status: {connected ? '🟢 connected' : '🔴 disconnected'}</p>
-      <p>Last message: <code>{lastMessage ?? '(waiting...)'}</code></p>
-    </div>
-    </div>
-  );
-}
-*/

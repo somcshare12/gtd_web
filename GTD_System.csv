@@ -1,0 +1,83 @@
+﻿ID,Area,Category,Sub_Category,Captured_Item,Actionable,Outcome_Type,Next_Action,Allocated_Duration ,Due_Date,Priority,Status
+1,OFFICE,EO3,S101 Handover,S101 Operation Performance ,Yes,Project,Rev S101 operation results for last week,30,,High,Inbox
+2,OFFICE,EO3,IQBAL Handover,Iqbal Performance ,Yes,Project,Rev IQBAL Progress,30,,High,Inbox
+3,OFFICE,EO3,Platoform Handover,,Yes,Project,"Rev Xband TM performance, Temparature, SOC, AOCS ",30,,High,Inbox
+4,OFFICE,EO3,GS Handover,,Yes,Project,GS Get issues list from Faisal,15,,High,Inbox
+5,OFFICE,EO3,S101 Parser App,S101 Parser App,No,Project,,0,,High,Inbox
+6,OFFICE,EO3,S101 Parser Web,S101 Parser Web,Yes,Project,plan the design and figure task list ,60,,High,Inbox
+7,OFFICE,EO,SPECTRE,OrbitAnalysis,Yes,Project,plan orbit analysis module ,30,,Medium,Inbox
+8,OFFICE,EO,SPECTRE,Power Analysis,No,Project,,0,,Medium,Inbox
+9,OFFICE,EO,SPECTRE,RF Analysis ,No,Project,,0,,Medium,Inbox
+10,OFFICE,EO,SPECTRE,Attitude Analysis,No,Project,,0,,Medium,Inbox
+11,OFFICE,EO,SPECTRE,Unit Health Analysis,No,Project,,0,,Medium,Inbox
+12,OFFICE,EO,SPECTRE,GS Analysis,No,Project,,0,,,
+13,OFFICE ,NewEO,SystemDesign,Project Plan ,Yes,Project,Prepare Project Plan,60,,High,Inbox
+14,OFFICE ,NewEO,SystemDesign,Architecure ,Yes,Project,Prepare New Architecture Diagram,60,,High,Inbox
+15,OFFICE ,NewEO,SystemDesign,Mass Budget ,Yes,Project,Float New Mass Budget ,30,,High,Inbox
+16,OFFICE ,NewEO,SystemDesign,Power Requirement,Yes,Project,Float New Power Requirement ,30,,High,Inbox
+17,OFFICE ,NewEO,SystemDesign,Launcher Requirement,Yes,Project,Find the Launcher information,30,,High,Inbox
+18,OFFICE ,NewEO,SystemDesign,Mechinacal Optimization,Yes,Project,"Look at new satellite mechanical Deisgn MicroSat, HS1, SAR 1 ",120,,High,Inbox
+19,OFFICE ,NewEO,SystemDesign,Thermal Design ,Yes,Project,"Look at new satellite mechanical Deisgn MicroSat, HS1, SAR 1 ",120,,High,Inbox
+20,OFFICE ,NewEO,SystemDesign,OBDH,Yes,Project,OBC Hardware Design ,60,,High,Inbox
+21,OFFICE ,NewEO,SystemDesign,RF Subsystem,Yes,Project,"RF Subsystem Status, Old Design ",15,,High,Inbox
+22,OFFICE ,NewEO,SystemDesign,Payload ,No,Project,,0,,High,Inbox
+23,OFFICE ,NewEO,SystemDesign,GS,Yes,Project,GS design integrated design assign to delagate to faisal,0,,High,Inbox
+24,OFFICE ,NewEO,SystemDesign,Testing ,Yes,Project,Thermal Testing EGSE,120,,High,Inbox
+25,OFFICE ,Kazakhstan,Send Requested Data ,Questionaire,Yes,Project,Rev the Questionaire and smed to Irfanullah ,0,,High,Inbox
+26,OFFICE ,ROVER,ROVER,Software Modification,Yes,Project,Get Status ,5,,Medium,Inbox
+27,OFFICE ,ROVER,ROVER,GS Status,Yes,Project,Get Status ,5,,Medium,Inbox
+28,OFFICE ,ROVER,ROVER,Hardware Status,Yes,Project,Get Status ,5,,Medium,Inbox
+29,OFFICE ,ROVER,ROVER,System design,Yes,Project,Get Status ,5,,Low,Inbox
+30,OFFICE ,FOG,FOG,New PCB Rev,Yes,Project,Rev the PCB sent,30,,URGENT,Inbox
+31,OFFICE ,FOG,FOG,Software Status ,No,Project,,0,,,Inbox
+32,OFFICE ,FOG,FOG,GS Software ,No,Project,,0,,,Inbox
+33,OFFICE ,FOG ,FOG,System Design ,No,Project,,0,,,Inbox
+34,OFFICE ,PVS,PVS,"Provide CTU ,SSRU FM",Yes,Project,,0,,,Inbox
+35,OFFICE ,HSOBC,HSOBC,Requirment Document ,Yes,Project,Prepare Brief Requirement Document ,60,,Medium,Inbox
+36,OFFICE ,Division Management,Equipment,,Yes,Project,Make a Devision Requirement Document ,60,,Medium,Inbox
+37,OFFICE ,Division Management,Task Assignment,,Yes,Project,Rev Division Assignment ,60,,Medium,Inbox
+38,OFFICE ,EO-1,Operation,Operation Review ,Yes,Project,"Rev Current Status MPS, Review ",30,,High,Inbox
+39,OFFICE ,EO-2,Operation,Operation Review ,Yes,Project,"Rev Current Status MPS, Review ",30,,High,Inbox
+40,OFFICE ,EO,GeoLocationAccuracy ,GeoLocationAccuracy,Yes,Project,Plan for Geo Location Accuracy,60,,Medium,Inbox
+41,OFFICE,Personal,Travel Adjustment,,Yes,Project,Prepare and handover all pending travel plans ,120,,URGENT,Inbox
+42,OFFICE,Personal,Official Phone Number ,,Yes,Project,apply for new Sim ,30,,URGENT,Inbox
+43,OFFICE,Personal,Home Phone Number,,Yes,Project,Change Landline number,0,,Medium,Inbox
+44,OFFICE,Personal,ISNET Presentation,,Yes,Project,"Prepare Isnet Presensation, transfer and send",60,,URGENT,Inbox
+45,OFFICE,Personal,WorkFlow ,,Yes,Project,Make list of workflows required,30,,Medium,Inbox
+46,OFFICE,Personal,Admin,Camera system,Yes,Project,Buy the new camera and install ,0,,,Inbox
+47,OFFICE,Personal,Admin,Camera system,Yes,Project,make plan for new system,0,,,Inbox
+48,OFFICE,Personal,Admin,My backpack,Yes,Project,make plan to organize,0,,,Inbox
+49,PERSONAL,Self,Finance,Financial plan,Yes,Project,,0,,,Inbox
+50,PERSONAL,Family ,Ibrahim,Choose Line ,Yes,Project,make a plan to choose the line ,60,,,Inbox
+51,PERSONAL,Family ,Ibrahim,Get Admision information ,Yes,Project,gather all the information online first ,60,,,Inbox
+52,PERSONAL,Family ,Ibrahim,Physical workout,Yes,Project,make to a plan to for pysical workput ,60,,,Inbox
+53,PERSONAL,Family ,Ibrahim,Discipline,Yes,Project,make a plan how to improve the dsicipline,60,,,Inbox
+54,PERSONAL,Family ,Ibrahim,Read books,Yes,Project,,0,,,Inbox
+55,PERSONAL,Family ,Ibrahim,Car Driving,Yes,Project,,0,,,Inbox
+56,PERSONAL,Family ,Fatima,Choose Line ,Yes,Project,,0,,,Inbox
+57,PERSONAL,Family ,Fatima,Prepare for future,Yes,Project,,0,,,Inbox
+58,PERSONAL,Family ,Fatima,Physical activity,Yes,Project,,0,,,Inbox
+59,PERSONAL,Family ,Maryam,Study reg + system,Yes,Project,,0,,,Inbox
+60,PERSONAL,Family ,Maryam,Study under,Yes,Project,,0,,,Inbox
+61,PERSONAL,Family ,Maryam,Maths,Yes,Project,,0,,,Inbox
+62,PERSONAL,Family ,Maryam,Physical activity,Yes,Project,,0,,,Inbox
+63,PERSONAL,Family ,Yahya,Study plan,Yes,Project,make a study plan ,0,,,Inbox
+64,PERSONAL,Family ,Yahya,Physical activity,Yes,Project,make a plan,0,,,Inbox
+65,HOME,Rooms,Long-term,Garage Plan,Yes,Project,Rev the plan and finilize ,60,,,Inbox
+66,HOME,Rooms,Long-term,Ibrahim room,Yes,Project,make a plan how to organize the room,60,,,Inbox
+67,HOME,Rooms,Long-term,Drawing room,Yes,Project,make a plan how to organize the room,60,,,Inbox
+68,HOME,Rooms,Long-term,AC room,Yes,Project,make a plan how to organize the room,60,,,Inbox
+69,HOME,Rooms,Long-term,Fatima room,Yes,Project,make a plan how to organize the room,60,,,Inbox
+70,HOME,Rooms,Long-term,Lounge,Yes,Project,make a plan how to organize the room,60,,,Inbox
+71,HOME,Rooms,Long-term,Kitchen,Yes,Project,make a plan how to organize the room,60,,,Inbox
+72,HOME,Rooms,Long-term,Fridge,Yes,Project,buy stand and make repair plan,120,,,Inbox
+73,HOME,Rooms,Long-term,Bath room,Yes,Project,make plan to make bath room better 1 and 2,120,,,Inbox
+74,HOME,Fixtures,Short-term,AC fitting,Yes,Project,make plan to buy new ac inline with room plans,240,,,Inbox
+75,HOME,Fixtures,Short-term,Locks,Yes,Project,change locks for ibraheem fatima and outside room. 3,180,,,Inbox
+76,HOME,Fixtures,Short-term,Parde installation,Yes,Project,install new curtain for ac rooms and fatima room,180,,,Inbox
+77,HOME,Fixtures,Short-term,Washer station,Yes,Project,make plan to oganize the washing room,60,,,Inbox
+78,HOME,Fixtures,Short-term,Washer station,Yes,Project,make plan to repair washing machine,60,,,Inbox
+79,HOME,Fixtures,Short-term,Kitchen fan,Yes,Project,buy a kichen fan and new lights,180,,,Inbox
+80,HOME,Car,Maintenance,Car cleaning,Yes,Project,make a plan to regularly clean car,30,,,Inbox
+81,HOME,Car,Maintenance,Car washing,Yes,Project,visit shop to get quote on the iner,120,,,Inbox
+82,HOME,Mobile ,Clean Sensitive Data,,Yes,Project,,0,,,Inbox
